@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.5.7](https://github.com/the-basilisk-ai/squad-cli/compare/cli-v0.5.6...cli-v0.5.7) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** remediate Dependabot security advisories ([#113](https://github.com/the-basilisk-ai/squad-cli/issues/113)) ([c797f15](https://github.com/the-basilisk-ai/squad-cli/commit/c797f15e1d115dc421282674af3b6eff2d333f19))
+* **deps:** remediate Dependabot security advisories ([#121](https://github.com/the-basilisk-ai/squad-cli/issues/121)) ([cfa6847](https://github.com/the-basilisk-ai/squad-cli/commit/cfa684743d9bb03080a7634046ccce66ea91e842))
+* **deps:** remediate Dependabot security advisories ([#124](https://github.com/the-basilisk-ai/squad-cli/issues/124)) ([4e81ada](https://github.com/the-basilisk-ai/squad-cli/commit/4e81adab9abf003edd7da03d98284822006ce0c3))
+
 ## [0.5.6](https://github.com/the-basilisk-ai/squad-cli/compare/cli-v0.5.5...cli-v0.5.6) (2026-11-02)
 
 
